@@ -1,0 +1,12 @@
+RECURSOS EDITABLES DEL CURSO
+
+Los archivos .py son guiones de Blender que crean escenas de práctica desde cero.
+1. Abre Blender y ve al espacio de trabajo Scripting.
+2. En Text, pulsa Open y selecciona el .py.
+3. Pulsa Run Script.
+4. Revisa la escena, modifica valores y guarda tu propio .blend.
+
+Los guiones borran los objetos que haya en la escena activa al ejecutarse. Para conservar un trabajo, abre primero un archivo nuevo o guarda una copia.
+
+01_primer_movimiento.py: cubo que se desplaza entre dos claves.
+02_pelota_rebota.py: pelota con rebotes y squash/stretch simples.
